@@ -1,0 +1,182 @@
+# ASP.NET Core specific
+## Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+[x64]/
+[x86]/
+[bB]uild/
+[bB]in/
+[Oo]bj/
+[Ll]og/
+
+# User-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Visual Studio files
+.vs/
+.vscode/
+.idea/
+
+# Visual Studio Code
+*.code-workspace
+
+# Rider
+.idea/
+*.sln.iml
+
+# Project files
+*.csproj.user
+*.dbmdl
+*.dbproj.schemaview
+*.jfm
+*.pidb
+*.publishsettings
+*.sln.ide
+global.json
+
+# NuGet packages
+packages/
+*.nupkg
+*.snupkg
+*.project.lock.json
+project.fragment.lock.json
+*.nuget.props
+*.nuget.targets
+
+# Paket dependency manager
+.paket/
+paket-files/
+
+# Test results
+[Tt]est[Rr]esults/
+[Bb]uildLogs/
+*.trx
+*.coverage
+*.coveragexml
+*.coveragejson
+*.dotCover
+*.TestResults.xml
+*.VisualState.xml
+
+# Code coverage
+*.coverage
+*.coveragexml
+*.coveragejson
+*.dotCover
+*.plang
+
+# Node.js / JavaScript
+node_modules/
+npm-debug.log
+yarn-error.log
+yarn-debug.log
+package-lock.json
+
+# ASP.NET Core Identity
+/Data/ProtectionKeys/
+
+# Entity Framework Core
+/Migrations/*.Designer.cs
+!/*/Migrations/*.Designer.cs
+!/*/Migrations/DesignTimeDbContextFactory.cs
+
+# Database
+*.mdf
+*.ldf
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+*.log
+*.logs
+logs/
+log/
+
+# Temp files
+*.tmp
+*.temp
+*.cache
+*.cachefile
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# User secrets
+secrets.json
+appsettings.*.json
+!appsettings.Development.json
+!appsettings.Production.json
+
+# Output files
+*.dll
+*.exe
+*.exe.config
+*.pdb
+*.pidb
+*.psess
+*.vshost.*
+*.ncrunchsolution
+
+# Web / CDN publish
+wwwroot/lib/
+wwwroot/dist/
+wwwroot/_framework/
+wwwroot/css/site.css.map
+
+# Azure Functions
+*.local.settings.json
+local.settings.json
+
+# Docker
+docker-compose*.override.yml
+.dockerignore
+
+# Health check endpoints (if you have them)
+healthchecksdb
+
+# BenchmarkDotNet
+BenchmarkDotNet.Artifacts/
+
+# SonarQube
+.sonarqube/
+.sonarlint/
+
+# Windows
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Linux
+*~
+
+# Backup files
+*.bak
+*.orig
+*.old
+*.backup
+
+# Compiled Python (if used)
+*.pyc
+
+# Webpack / build tools
+/webpack-stats.json
+/webpack-stats.*
+
+# Debug generated files
+*.diagram
+*.diagram.layout
